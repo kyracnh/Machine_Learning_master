@@ -18,3 +18,11 @@ Let's unlock the power of data and build intelligent systems together! 🤖
 - **Machine Learning (ML):** A subset of AI focused on building systems that **learn from data** to make predictions or decisions without explicit programming.  
 
 - **AI Agent:** An intelligent system that **perceives its environment, reasons, and takes actions** to achieve specific goals. ML can be a component of an AI agent, helping it **learn and improve** over time.
+---
+## Deep Learning
+
+**Deep Learning (DL)** is a subset of **Machine Learning** that uses **artificial neural networks** with multiple layers (hence "deep") to automatically learn **hierarchical patterns** from data.  
+
+It is especially powerful for tasks like **image recognition, natural language processing, and speech recognition**, where traditional ML methods struggle.
+
+---
