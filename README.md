@@ -26,3 +26,4 @@ Let's unlock the power of data and build intelligent systems together! 🤖
 It is especially powerful for tasks like **image recognition, natural language processing, and speech recognition**, where traditional ML methods struggle.
 
 ---
+![How-Machine-Learning-Works_](https://github.com/user-attachments/assets/ab7bd3f4-ca2d-481b-b17a-b57a5c391043)
